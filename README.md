@@ -1,15 +1,15 @@
 # Learning to Extract Structured Entities Using Language Models
 
+> [!IMPORTANT]
+> **This repository is archived and is no longer maintained.**
+> The code and datasets remain available to reproduce the paper's results. There will be no further development, bug fixes, or security updates. We no longer accept issues or pull requests.
+> You may fork the code under the [MIT license](LICENSE). See the [support policy](SUPPORT.md) and [instructions for reporting security concerns](SECURITY.md).
+
 <p align="left">
     <a href="https://opensource.org/licenses/MIT">
         <img alt="License" src="https://img.shields.io/badge/License-MIT-yellow.svg">
     </a>
 </p>
-
-[![CodeQL](https://github.com/microsoft/Structured-Entity-Extraction/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/microsoft/Structured-Entity-Extraction/actions/workflows/github-code-scanning/codeql)
-
-[![Dependabot Updates](https://github.com/microsoft/Structured-Entity-Extraction/actions/workflows/dependabot/dependabot-updates/badge.svg)](https://github.com/microsoft/Structured-Entity-Extraction/actions/workflows/dependabot/dependabot-updates)
-
 
 **[🔥 Oral, top 7% of all accepted papers 🔥]**
 
@@ -29,7 +29,7 @@ conda activate MuSEE
 
 ## Directory structure
 ```
-data/  # Dataset generation code will be released soon due to internal process to go through.
+data/  # Datasets and data loading code
 |-- GPT4-based/  # GPT4-based dataset
 |-- Wikidata-based/  # Wikidata-based dataset
 |-- nyt/  # New York Times Relation Extraction dataset
@@ -71,7 +71,7 @@ must contain a model state dictionary, as saved by the trainer. They are loaded
 with `weights_only=True`; custom pickled objects are rejected without falling
 back to unrestricted pickle loading.
 
-## Citation and Contact
+## Citation
 If you find this paper useful, please cite our work:
 ```
 @inproceedings{wu2024structured,
@@ -84,6 +84,3 @@ If you find this paper useful, please cite our work:
     publisher = "Association for Computational Linguistics",
 }
 ```
-
-💬 If you have any questions, feel free to contact us through email (haolun.wu@mail.mcgill.ca, ye.yuan3@mail.mcgill.ca) or Github issues. Enjoy!
-
